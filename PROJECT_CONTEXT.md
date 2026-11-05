@@ -1,6 +1,6 @@
 # CodexVault – Projektkontext
 
-Stand: 30. August 2026
+Stand: 5. November 2026
 Status: Die erste Final-Veröffentlichung 1.0 ist erfolgt. Der öffentliche Quellcode und vier vorherige Beta-Veröffentlichungen liegen vor.
 
 Die allgemeinen Arbeits-, Git-, Veröffentlichungs- und Repository-Datenschutzregeln stehen verbindlich in `AGENTS.md`. Diese Datei enthält den projektspezifischen technischen und funktionalen Kontext.
@@ -129,6 +129,8 @@ Die Tests prüfen derzeit zentrale Backup- und ZIP-Verhalten. Jede spätere Beta
 - Die öffentlichen README- und Handbuchdateien sind zweisprachig. Ihre Feature-Listen dürfen nur tatsächlich umgesetzte Funktionen enthalten.
 
 ## Bekannte Einschränkungen
+
+- Ein gemeinsamer Ablauf für Codex-Konfiguration und MCP-Wiederherstellungssicherungen ist ein offener Vorschlag in `NEXT_STEPS.md`; er ist noch nicht umgesetzt.
 
 - Die Archivansicht ist kein Dateibrowser: Sie zeigt nur die lokal gespeicherten, zuvor von CodexVault erstellten und noch vorhandenen ZIP-Backups. Sie durchsucht keine Zielordner und importiert keine unbekannten Pakete automatisch.
 - Weitere Sprachen über Englisch und Deutsch hinaus sind nicht umgesetzt.
