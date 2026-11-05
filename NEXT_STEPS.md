@@ -6,6 +6,7 @@ Stand: 5. November 2026
 
 CodexVault soll geprüft und bei Eignung erweitert werden, damit ein gemeinsamer Ablauf die Codex-Konfiguration und ausgewählte MCP-Server sichert. Die Sicherungen sollen getrennt bleiben und unabhängig voneinander wiederhergestellt werden können. Die Erweiterung ist noch nicht umgesetzt.
 
+- Einen eigenen Menüeintrag für MCP-Sicherungen vorsehen, über den sich Sicherung und Wiederherstellung der MCP-Server erreichen lassen.
 - Den Umfang für Codex-Einstellungen, Skills, Plugins und ausgewählte MCP-Server festlegen. Dabei auch Starthelfer, Konfigurationen, Abhängigkeiten und symbolische Links berücksichtigen, soweit sie für eine Wiederherstellung benötigt werden.
 - Für ausdrücklich ausgewählte, eindeutig zugeordnete Zugangsdaten eine sichere Schlüsselbund-Sicherung und Wiederherstellung prüfen. Zugangsdaten dürfen nicht in Protokollen oder unverschlüsselten Zwischenkopien landen; vorhandene Einträge dürfen nicht unbemerkt überschrieben werden.
 - Zwei auswählbare Sicherungsziele und einen Vergleich der erstellten Kopien vorsehen. Eine Aufbewahrungsregel erst nach erfolgreicher Prüfung anwenden; Löschungen müssen den bestehenden Bestätigungsregeln entsprechen.

@@ -132,7 +132,7 @@ Die Tests prüfen derzeit zentrale Backup- und ZIP-Verhalten. Jede spätere Beta
 
 - Auswahl und Anzeige von Projekt-Backup-Ausschlüssen sowie eine vollständige Sicherung des gewählten Projektordners sind eine offene Aufgabe in `NEXT_STEPS.md`; sie sind noch nicht umgesetzt.
 
-- Ein gemeinsamer Ablauf für Codex-Konfiguration und MCP-Wiederherstellungssicherungen ist ein offener Vorschlag in `NEXT_STEPS.md`; er ist noch nicht umgesetzt.
+- Ein gemeinsamer Ablauf für Codex-Konfiguration und MCP-Wiederherstellungssicherungen mit eigenem MCP-Menüeintrag ist ein offener Vorschlag in `NEXT_STEPS.md`; er ist noch nicht umgesetzt.
 
 - Die Archivansicht ist kein Dateibrowser: Sie zeigt nur die lokal gespeicherten, zuvor von CodexVault erstellten und noch vorhandenen ZIP-Backups. Sie durchsucht keine Zielordner und importiert keine unbekannten Pakete automatisch.
 - Weitere Sprachen über Englisch und Deutsch hinaus sind nicht umgesetzt.
