@@ -114,6 +114,8 @@ Scripts/package-release-artifacts.sh beta CodexVault-<VERSION>
 Scripts/package-release-artifacts.sh final CodexVault-<VERSION>
 ```
 
+Das Skript schreibt und prüft `dist/SHA256SUMS.txt` für DMG und ZIP. Hänge die Datei zusammen mit den beiden Paketen an das freigegebene Release an.
+
 Das Skript lehnt Dev ab, erstellt ausschließlich DMG und ZIP, prüft beide und stellt sicher, dass die DMG neben der App einen `Applications`-Link enthält.
 
 Die Tests prüfen derzeit zentrale Backup- und ZIP-Verhalten. Jede spätere Beta- oder Final-Veröffentlichung braucht einen angehängten Datenschutzbericht. Für die Veröffentlichung bleibt die App ad-hoc signiert; die einmalige, app-spezifische Gatekeeper-Freigabe ist vorgesehen. Einen Apple-Developer-Account, Zertifikate oder eine Notarisierung setzt der aktuelle Workflow nicht voraus.

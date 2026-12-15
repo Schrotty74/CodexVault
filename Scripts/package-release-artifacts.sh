@@ -115,9 +115,14 @@ if strings "$mount_directory/$display_name.app/Contents/MacOS/CodexVault" | grep
     exit 1
 fi
 
+checksum_path="$distribution_directory/SHA256SUMS.txt"
+(
+    cd "$distribution_directory"
+    shasum -a 256 "$(basename "$dmg_path")" "$(basename "$zip_path")" > SHA256SUMS.txt
+    shasum -a 256 -c SHA256SUMS.txt
+)
 echo "Release artifacts created:"
 echo "  $zip_path"
-shasum -a 256 "$zip_path"
 echo "  $dmg_path"
-shasum -a 256 "$dmg_path"
+echo "  $checksum_path"
 echo "Verified DMG contains $display_name.app and Applications -> /Applications."
