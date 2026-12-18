@@ -6,6 +6,8 @@
 
 [English](README.md)
 
+> **End of Life:** CodexVault wird nicht mehr weiterentwickelt. Es gibt keine weiteren Updates.
+
 CodexVault ist eine lokale macOS-App zum Erstellen geprüfter Sicherungen von
 ausgewählten Arbeitsordnern und Codex-bezogenen Daten. Die Wiederherstellung
 erstellt immer neue Ordner und überschreibt keine vorhandenen Dateien. Es gibt
