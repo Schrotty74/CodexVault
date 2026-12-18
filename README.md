@@ -6,6 +6,8 @@
 
 [Deutsch](README.de.md)
 
+> **End of Life:** CodexVault is no longer maintained and will not receive further updates.
+
 CodexVault is a local macOS backup and restore app for creating verified backups of selected work folders, OpenAI Codex-related data and ChatGPT exports, then restoring them into new folders without overwriting existing files. It does not upload data or run silent backups.
 
 ## Features
